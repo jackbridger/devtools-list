@@ -1,5 +1,11 @@
 [
   {
+    "slug": "agent-qa",
+    "name": "Agent QA",
+    "url": "https://vostride.com/docs/agent-qa",
+    "description": "Agent QA is an autonomous application-testing agent that runs natural-language web and mobile tests through a CLI, MCP, or agent skills, with execution memory and UI adaptation."
+  },
+  {
     "slug": "trigger-dev",
     "name": "Trigger.dev",
     "url": "https://trigger.dev",
