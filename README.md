@@ -2,7 +2,7 @@
 
 # Developer Tools Directory
 
-A comprehensive list of 571 developer tools, maintained by [Scaling DevTools](https://scalingdevtools.com) as part of our [DevTools landing-page gallery](https://scalingdevtools.com/landing-pages).
+A comprehensive list of 572 developer tools, maintained by [Scaling DevTools](https://scalingdevtools.com) as part of our [DevTools landing-page gallery](https://scalingdevtools.com/landing-pages).
 
 We track these companies’ homepages to help DevTools founders and teams study how developer products explain themselves. This repository is public so the directory can improve with the community.
 
@@ -14,6 +14,7 @@ Missing a DevTool? [Suggest it for the landing-page gallery](https://scalingdevt
 | AG Grid | [ag-grid.com](https://ag-grid.com) | AG Grid is a feature-rich Data Grid for all major JavaScript frameworks, offering filtering, grouping, pivoting, and more. Free and open-source. Upgrade to Enterprise for advanced features. |
 | Agency Tool Company | [agencytool.com](https://agencytool.com) | Over-the-air (OTA) software updates and fleet management built for robotics. Ship code, containers and configs to field robots 20x faster than a docker pull. |
 | Agent FM | [agentfm.ai](https://agentfm.ai) | Describe the outcome. Agent FM completes the work across your files, browser, and inbox. |
+| Agent QA | [vostride.com/docs/agent-qa](https://vostride.com/docs/agent-qa) | Agent QA is an autonomous application-testing agent that runs natural-language web and mobile tests through a CLI, MCP, or agent skills, with execution memory and UI adaptation. |
 | Agnost AI | [agnost.ai](https://agnost.ai) | Product analytics for conversational agents. Find silent failures, user frustration, feature requests, and policy violations across every conversation. |
 | Aikido | [aikido.dev](https://aikido.dev) | Detect, pentest, and block security threats across your entire stack - from one unified platform. |
 | Airbrake | [airbrake.io](https://airbrake.io) | Error monitoring and application performance management for software teams. |
