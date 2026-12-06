@@ -1,5 +1,11 @@
 [
   {
+    "slug": "giky-api",
+    "name": "Giky API",
+    "url": "https://gikyapi.com/",
+    "description": "REST API for asynchronous text-to-video and image-to-video tasks, with a public model and pricing catalog."
+  },
+  {
     "slug": "trigger-dev",
     "name": "Trigger.dev",
     "url": "https://trigger.dev",
