@@ -2,7 +2,7 @@
 
 # Developer Tools Directory
 
-A comprehensive list of 571 developer tools, maintained by [Scaling DevTools](https://scalingdevtools.com) as part of our [DevTools landing-page gallery](https://scalingdevtools.com/landing-pages).
+A comprehensive list of 572 developer tools, maintained by [Scaling DevTools](https://scalingdevtools.com) as part of our [DevTools landing-page gallery](https://scalingdevtools.com/landing-pages).
 
 We track these companies’ homepages to help DevTools founders and teams study how developer products explain themselves. This repository is public so the directory can improve with the community.
 
@@ -193,6 +193,7 @@ Missing a DevTool? [Suggest it for the landing-page gallery](https://scalingdevt
 | Galileo | [galileo.ai](https://galileo.ai) | Galileo's AI observability and evaluation platform empowers AI teams to evaluate, monitor, and protect GenAI applications and agents at enterprise scale. |
 | Gel | [geldata.com](https://geldata.com) | Gel is an open-source database designed to address ergonomic limitations of SQL and relational modeling, without sacrificing type safety or performance. |
 | Ghostty | [ghostty.org](https://ghostty.org) | Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration. |
+| Giky API | [gikyapi.com](https://gikyapi.com/) | REST API for asynchronous text-to-video and image-to-video tasks, with a public model and pricing catalog. |
 | Giskard | [giskard.ai](https://giskard.ai) | Secure AI agents with Giskard’s continuous AI red teaming. Detect vulnerabilities, improve LLM security, and safeguard your AI systems. |
 | GitBook | [gitbook.com](https://gitbook.com) | GitBook is a knowledge platform that connects your docs, product and users, answers user questions, and identifies knowledge gaps. Docs-as-code support & AI insights included. |
 | GitButler | [gitbutler.com](https://gitbutler.com) | Git client and branch-management tool for organizing changes and parallel development. |
